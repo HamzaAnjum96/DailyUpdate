@@ -1,0 +1,464 @@
+{
+  "week": 50,
+  "rev": "A",
+  "start": "2026-12-06",
+  "end": "2026-12-13",
+  "checked": "2026-12-08",
+  "tz": "GMT",
+  "note": "Checked 8 December 2026. All times are GMT. Live transport alerts and ticket availability can change; use the linked sources before travelling.",
+  "cards": [
+    {
+      "type": "sale",
+      "sub": "Markets",
+      "short": "Christmas Markets",
+      "tag": "MARKET / CITY CENTRE",
+      "title": "Christmas markets open across ten sites",
+      "body": "Manchester’s Christmas markets are open daily from 10:00 to 21:00 through Tuesday 22 December. Find stalls at Albert Square, Cathedral Gardens, Corn Exchange, Exchange Square, Exchange Street, King Street West, Lincoln Square, Market Street, New Cathedral Street and St Ann’s Square. Albert Square and Cathedral Gardens continue to Sunday 3 January.",
+      "when": "Daily · 10:00–21:00 · main markets to 22 Dec",
+      "what": "Ten festive market sites",
+      "where": "Manchester city centre",
+      "days": "all",
+      "src": [
+        8
+      ],
+      "links": [
+        [
+          "https://tfgm.com/manchester-christmas-markets",
+          "Bee Network: markets and travel"
+        ]
+      ],
+      "mg": {
+        "kind": "count",
+        "value": "10",
+        "caption": "Market locations",
+        "sub": "Main markets to 22 Dec"
+      },
+      "mg_caption": [
+        "MKT / CITY CENTRE",
+        "10:00–21:00"
+      ],
+      "mg_alt": "Ten locations host this year's Manchester Christmas markets.",
+      "chip": "Daily",
+      "priority": true,
+      "headline": "10 CHRISTMAS MARKET SITES"
+    },
+    {
+      "type": "event",
+      "sub": "Heaton Park",
+      "short": "Northern Lights",
+      "tag": "EVENT / LIGHT TRAIL",
+      "title": "Northern Lights at Heaton Park",
+      "body": "The Northern Lights trail runs at Heaton Park through Thursday 31 December. It follows a roughly mile-long route through the park, with a festive village serving food and drink. Entry is ticketed and timed; check the organiser’s calendar for open dates and available slots before travelling.",
+      "when": "Selected evenings to Thu 31 Dec",
+      "what": "Timed, ticketed light trail",
+      "where": "Heaton Park",
+      "days": "all",
+      "src": [
+        7
+      ],
+      "links": [
+        [
+          "https://northernlightsmanchester.com/",
+          "Northern Lights Manchester"
+        ]
+      ],
+      "mg": {
+        "kind": "count",
+        "value": "1",
+        "caption": "Mile-long light trail",
+        "sub": "Timed entry"
+      },
+      "mg_caption": [
+        "EVT / LIGHT TRAIL",
+        "Check current slots"
+      ],
+      "mg_alt": "A light trail about one mile long, with timed entry.",
+      "chip": "Ticketed"
+    },
+    {
+      "type": "event",
+      "sub": "Museum",
+      "short": "The Table at Chanukah",
+      "tag": "EVENT / MUSEUM",
+      "title": "A Chanukah evening at Manchester Jewish Museum",
+      "body": "Manchester Jewish Museum is hosting The Table: Around The Museum at Chanukah on Thursday 10 December. The evening explores the festival through food, stories and history. It starts at 18:30 at the museum on Cheetham Hill Road. Check the museum’s listing for booking and access information.",
+      "when": "Thu 10 Dec · 18:30",
+      "what": "Food, stories and history",
+      "where": "Manchester Jewish Museum",
+      "days": [
+        "2026-12-10"
+      ],
+      "src": [
+        13
+      ],
+      "links": [
+        [
+          "https://www.manchesterjewishmuseum.com/whats-on/",
+          "Manchester Jewish Museum: events calendar"
+        ]
+      ],
+      "chip": "18:30",
+      "mg": {
+        "kind": "count",
+        "value": "10",
+        "caption": "December",
+        "sub": "18:30"
+      },
+      "mg_caption": [
+        "EVT / MUSEUM",
+        "18:30"
+      ],
+      "mg_alt": "10 · December · 18:30"
+    },
+    {
+      "type": "event",
+      "sub": "Museum",
+      "short": "Christmas buses",
+      "tag": "FAMILY / VINTAGE BUSES",
+      "title": "Christmas running weekend at the Museum of Transport",
+      "body": "The Museum of Transport is running a Christmas weekend with festive food and decorations on Saturday 12 and Sunday 13 December. The museum is open 10:00–16:30 and standard admission applies. Free heritage buses connect the museum with the city centre on both days; check the timetable for the boarding points.",
+      "when": "Sat 12–Sun 13 Dec · 10:00–16:30",
+      "what": "Standard museum admission · free heritage bus",
+      "where": "Museum of Transport, Boyle Street",
+      "days": [
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "src": [
+        5,
+        6
+      ],
+      "links": [
+        [
+          "https://motgm.uk/events-themed.html",
+          "Museum of Transport: Christmas Running Weekend"
+        ],
+        [
+          "https://motgm.uk/events-buses.html",
+          "Museum of Transport: heritage bus timetable"
+        ]
+      ],
+      "mg": {
+        "kind": "hours",
+        "title": "Museum opening hours",
+        "from": "10:00",
+        "to": "16:30",
+        "axis": [
+          9,
+          18
+        ],
+        "label": "Open both days",
+        "foot": "Free heritage bus · see timetable"
+      },
+      "mg_caption": [
+        "HRS / MUSEUM",
+        "12–13 December"
+      ],
+      "mg_alt": "The museum is open from 10:00 to 16:30 both days.",
+      "chip": "Sat + Sun"
+    },
+    {
+      "type": "event",
+      "sub": "Football",
+      "short": "City v Chelsea",
+      "tag": "SPORT / ETIHAD",
+      "title": "City host Chelsea on Saturday evening",
+      "body": "Manchester City play Chelsea at the Etihad Stadium on Saturday 12 December. The club lists kick-off at 17:30. If you’re using the Etihad Campus area on Saturday evening, check your arrival and return journey and leave extra time around the match.",
+      "when": "Sat 12 Dec · 17:30",
+      "what": "Premier League home match",
+      "where": "Etihad Stadium",
+      "days": [
+        "2026-12-12"
+      ],
+      "src": [
+        9
+      ],
+      "links": [
+        [
+          "https://www.mancity.com/news/mens/manchester-city-chelsea-202627-tickets-hospitality-63931998",
+          "Manchester City: Chelsea home fixture"
+        ]
+      ],
+      "mg": {
+        "kind": "week",
+        "marks": [
+          {
+            "date": "2026-12-12",
+            "label": "Chelsea",
+            "sub": "17:30"
+          }
+        ]
+      },
+      "mg_caption": [
+        "FIX / FOOTBALL",
+        "Saturday evening"
+      ],
+      "mg_alt": "Manchester City versus Chelsea kicks off at 17:30 on Saturday.",
+      "chip": "Sat · 17:30"
+    },
+    {
+      "type": "event",
+      "sub": "Pantomime",
+      "short": "Dick Whittington",
+      "tag": "EVENT / PANTOMIME",
+      "title": "Dick Whittington at Manchester Opera House",
+      "body": "Jason Manford and Ben Nickless lead this year’s Opera House pantomime. The ticket calendar lists performances at 14:30 and 19:00 on Saturday 12 December, and at 13:00 and 17:00 on Sunday 13 December. Check the calendar for current ticket availability and prices.",
+      "when": "Sat 12 Dec · 14:30 / 19:00; Sun 13 Dec · 13:00 / 17:00",
+      "what": "Family pantomime",
+      "where": "Opera House, Quay Street",
+      "days": [
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "src": [
+        12
+      ],
+      "links": [
+        [
+          "https://www.atgtickets.com/shows/dick-whittington-pantomime/opera-house-manchester/tickets/967E7C48-4869-429E-87C8-A162B2D3BFDB",
+          "ATG Tickets: Dick Whittington performance calendar"
+        ]
+      ],
+      "chip": "12–13 Dec",
+      "mg": {
+        "kind": "count",
+        "value": "4",
+        "caption": "Weekend performances",
+        "sub": "12–13 Dec"
+      },
+      "mg_caption": [
+        "EVT / PANTOMIME",
+        "12–13 Dec"
+      ],
+      "mg_alt": "4 · Weekend performances · 12–13 Dec"
+    },
+    {
+      "type": "event",
+      "sub": "Theatre",
+      "short": "A Christmas Carol",
+      "tag": "EVENT / THEATRE",
+      "title": "The Old Vic’s A Christmas Carol opens at Lowry",
+      "body": "Lowry opens The Old Vic’s staging of A Christmas Carol on Friday 11 December. Jack Thorne’s adaptation brings Scrooge and the three ghosts to Salford for a run through Sunday 10 January. Check the venue’s listing for performance times and tickets.",
+      "when": "Fri 11 Dec–Sun 10 Jan",
+      "what": "Stage adaptation of Dickens",
+      "where": "Lowry, Salford Quays",
+      "days": [
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "src": [
+        14
+      ],
+      "links": [
+        [
+          "https://www.thelowry.com/the-old-vic-s-smash-hit-a-christmas-carol-to-premiere-at-lowry-this-christmas-lrfg",
+          "Lowry: A Christmas Carol"
+        ]
+      ],
+      "chip": "Through 10 Jan",
+      "mg": {
+        "kind": "count",
+        "value": "11",
+        "caption": "December opening",
+        "sub": "Through 10 Jan"
+      },
+      "mg_caption": [
+        "EVT / THEATRE",
+        "Through 10 Jan"
+      ],
+      "mg_alt": "11 · December opening · Through 10 Jan"
+    },
+    {
+      "type": "news",
+      "sub": "Consultation",
+      "short": "Wythenshawe roads",
+      "tag": "COUNCIL / CONSULTATION",
+      "title": "Have your say on Wythenshawe speed-limit plans",
+      "body": "Manchester City Council is consulting on proposed 20 mph limits on roads in Wythenshawe. This is a proposal, not a change already in force. If you live, travel or work in the area, check the council’s maps and submit any comments by Wednesday 6 January 2027.",
+      "when": "Consultation closes Wed 6 Jan",
+      "what": "Proposed 20 mph limits",
+      "where": "Wythenshawe",
+      "days": "all",
+      "src": [
+        10
+      ],
+      "links": [
+        [
+          "https://www.manchester.gov.uk/consultations-and-surveys/wythenshawe-30-to-20mph-speed-reduction-consultation2",
+          "Manchester City Council: Wythenshawe consultation"
+        ]
+      ],
+      "mg": {
+        "kind": "count",
+        "value": "20",
+        "caption": "Proposed mph limit",
+        "sub": "Comments by 6 Jan"
+      },
+      "mg_caption": [
+        "NEWS / CONSULTATION",
+        "Proposal only"
+      ],
+      "mg_alt": "The council is consulting on proposed 20 mph limits.",
+      "chip": "Open for comments"
+    },
+    {
+      "type": "transport",
+      "sub": "Bus",
+      "short": "Bus diversions",
+      "tag": "BUS / CRUMPSALL + CITY CENTRE",
+      "title": "Bus diversions in Crumpsall and the city centre",
+      "body": "Hospital buses including the 41, 52 and 156 divert for Crumpsall Way repairs from 07:00 Saturday 12 December to 15:30 Sunday 13 December. Crescent Road works also affect the 41, 52, 53, 94 and 151. In town, the 41 diverts around a one-way closure on Corporation Street between Miller Street and Todd Street this weekend. Check your stop before leaving.",
+      "when": "Ongoing works · extra diversions 12–13 Dec",
+      "what": "Hospital, Crescent Road and Corporation Street",
+      "where": "Crumpsall · Manchester city centre",
+      "days": "all",
+      "src": [
+        1,
+        2,
+        3,
+        11
+      ],
+      "links": [
+        [
+          "https://tfgm.com/travel-updates/live-departures/bus/1800NB00871?limit=20&no-script=true",
+          "Bee Network: Cheetham Hill bus alerts"
+        ],
+        [
+          "https://tfgm.com/travel-updates/live-departures/bus/the-trafford-centre-bus?no-script=true&serviceName=20&serviceName=52&serviceName=X22&serviceName=station-map",
+          "Bee Network: route 52 alerts"
+        ]
+      ],
+      "mg": {
+        "kind": "week",
+        "marks": [
+          {
+            "date": "2026-12-12",
+            "label": "Closure",
+            "sub": "07:00"
+          },
+          {
+            "date": "2026-12-13",
+            "label": "Reopens",
+            "sub": "15:30"
+          }
+        ]
+      },
+      "mg_caption": [
+        "BUS / HOSPITAL",
+        "Weekend repair works"
+      ],
+      "mg_alt": "Closure starts at 07:00 on Saturday and is due to end at 15:30 on Sunday.",
+      "meter": 3
+    },
+    {
+      "type": "transport",
+      "sub": "Rail",
+      "short": "Deansgate closes early",
+      "tag": "RAIL / CITY CENTRE",
+      "title": "Deansgate station closes early on Friday and Saturday",
+      "body": "Deansgate rail station closes at 20:00 on Friday 11 December and 18:00 on Saturday 12 December. Bee Network expects Saturday and Sunday to be among the busiest city-centre days of the month. Check your last train and the station it leaves from before heading into town.",
+      "when": "Fri 11–Sun 13 Dec",
+      "what": "Early station closure · busy weekend",
+      "where": "Deansgate rail station",
+      "days": [
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "src": [
+        4
+      ],
+      "links": [
+        [
+          "https://tfgm.com/christmas/travel-information",
+          "Bee Network: Christmas travel"
+        ]
+      ],
+      "mg": {
+        "kind": "week",
+        "marks": [
+          {
+            "date": "2026-12-11",
+            "label": "Station",
+            "sub": "closes 20:00"
+          },
+          {
+            "date": "2026-12-12",
+            "label": "Station",
+            "sub": "closes 18:00"
+          },
+          {
+            "date": "2026-12-13",
+            "label": "Busy",
+            "sub": "allow time"
+          }
+        ]
+      },
+      "mg_caption": [
+        "RAIL / CLOSING TIMES",
+        "Deansgate station"
+      ],
+      "mg_alt": "Deansgate station closes at 20:00 on Friday and 18:00 on Saturday; Sunday is forecast to be busy.",
+      "meter": 3
+    }
+  ],
+  "sources": [
+    [
+      "https://tfgm.com/travel-updates/live-departures/bus/1800NB00871?limit=20&no-script=true",
+      "Bee Network: Cheetham Hill bus alerts"
+    ],
+    [
+      "https://tfgm.com/travel-updates/live-departures/bus/the-trafford-centre-bus?no-script=true&serviceName=20&serviceName=52&serviceName=X22&serviceName=station-map",
+      "Bee Network: route 52 alerts"
+    ],
+    [
+      "https://tfgm.com/travel-updates/live-departures/bus/1800NB42831?no-script=true&serviceName=118&serviceName=149&serviceName=151&serviceName=41&serviceName=52&serviceName=53&serviceName=56&serviceName=94",
+      "Bee Network: hospital stop alerts"
+    ],
+    [
+      "https://tfgm.com/christmas/travel-information",
+      "Bee Network: Christmas travel"
+    ],
+    [
+      "https://motgm.uk/events-themed.html",
+      "Museum of Transport: Christmas Running Weekend"
+    ],
+    [
+      "https://motgm.uk/events-buses.html",
+      "Museum of Transport: heritage bus timetable"
+    ],
+    [
+      "https://northernlightsmanchester.com/",
+      "Northern Lights Manchester"
+    ],
+    [
+      "https://tfgm.com/manchester-christmas-markets",
+      "Bee Network: markets and travel"
+    ],
+    [
+      "https://www.mancity.com/news/mens/manchester-city-chelsea-202627-tickets-hospitality-63931998",
+      "Manchester City: Chelsea home fixture"
+    ],
+    [
+      "https://www.manchester.gov.uk/consultations-and-surveys/wythenshawe-30-to-20mph-speed-reduction-consultation2",
+      "Manchester City Council: Wythenshawe consultation"
+    ],
+    [
+      "https://tfgm.com/travel-updates/live-departures/bus/shudehill-interchange-bus?no-script=true&serviceName=156&serviceName=X41&serviceName=station-map",
+      "Bee Network: route 156 alerts"
+    ],
+    [
+      "https://www.atgtickets.com/shows/dick-whittington-pantomime/opera-house-manchester/tickets/967E7C48-4869-429E-87C8-A162B2D3BFDB",
+      "ATG Tickets: Dick Whittington performance calendar"
+    ],
+    [
+      "https://www.manchesterjewishmuseum.com/whats-on/",
+      "Manchester Jewish Museum: events calendar"
+    ],
+    [
+      "https://www.thelowry.com/the-old-vic-s-smash-hit-a-christmas-carol-to-premiere-at-lowry-this-christmas-lrfg",
+      "Lowry: A Christmas Carol"
+    ]
+  ]
+}
