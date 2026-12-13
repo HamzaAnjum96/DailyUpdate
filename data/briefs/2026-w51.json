@@ -1,0 +1,446 @@
+{
+  "week": 51,
+  "rev": "A",
+  "start": "2026-12-13",
+  "end": "2026-12-20",
+  "checked": "2026-12-13",
+  "tz": "GMT",
+  "note": "Checked 13 December 2026. All times are GMT. Confirm site hours, tickets and transport before travelling.",
+  "cards": [
+    {
+      "type": "sale",
+      "sub": "Markets",
+      "short": "Christmas markets",
+      "tag": "MARKET / CITY CENTRE",
+      "title": "Last full weekend for all ten Christmas markets",
+      "body": "Saturday 19 and Sunday 20 December are the last full weekend for all ten sites: Albert Square, Cathedral Gardens, Corn Exchange, Exchange Square, Exchange Street, King Street West, Lincoln Square, Market Street, New Cathedral Street and St Ann’s Square. Most close Tuesday 22 December. Albert Square and Cathedral Gardens continue to Sunday 3 January.",
+      "when": "Sat 19–Sun 20 Dec · check site hours",
+      "what": "Ten city-centre locations",
+      "where": "Manchester city centre",
+      "days": "all",
+      "src": [
+        1
+      ],
+      "links": [
+        [
+          "https://www.manchester.gov.uk/christmas-in-manchester-2026/christmas-markets",
+          "Manchester City Council: market sites and hours"
+        ]
+      ],
+      "mg": {
+        "kind": "count",
+        "value": "10",
+        "caption": "Market sites",
+        "sub": "Most close 22 Dec"
+      },
+      "mg_caption": [
+        "MARKET / CITY CENTRE",
+        "Most close 22 Dec"
+      ],
+      "mg_alt": "10 · Market sites · Most close 22 Dec",
+      "chip": "Most close 22 Dec",
+      "priority": true,
+      "headline": "LAST FULL MARKETS WEEKEND"
+    },
+    {
+      "type": "event",
+      "sub": "Heaton Park",
+      "short": "Heaton Park Christmas",
+      "tag": "FAMILY / HEATON PARK",
+      "title": "Daytime grotto opens at Heaton Park",
+      "body": "Zip World’s Christmas Grotto opens Saturday 19 December and runs daily through Christmas Eve. Children can decorate baubles and make reindeer food. It’s separate from Northern Lights, the evening walk through the park, which runs on selected nights through 31 December. Both are ticketed; check the right booking calendar.",
+      "when": "Grotto from Sat 19 Dec · light trail selected evenings",
+      "what": "Two separately ticketed events",
+      "where": "Heaton Park",
+      "days": [
+        "2026-12-19",
+        "2026-12-20"
+      ],
+      "src": [
+        2,
+        3
+      ],
+      "links": [
+        [
+          "https://www.zipworld.co.uk/events/manchesters-christmas-grotto",
+          "Zip World: Heaton Park grotto"
+        ],
+        [
+          "https://northernlightsmanchester.com/",
+          "Northern Lights: event and bookings"
+        ]
+      ],
+      "mg": {
+        "kind": "count",
+        "value": "19",
+        "caption": "December grotto opening",
+        "sub": "Book timed entry"
+      },
+      "mg_caption": [
+        "FAMILY / HEATON PARK",
+        "Book timed entry"
+      ],
+      "mg_alt": "19 · December grotto opening · Book timed entry",
+      "chip": "Book timed entry"
+    },
+    {
+      "type": "event",
+      "sub": "Museum",
+      "short": "Winter science",
+      "tag": "FAMILY / FREE MUSEUM",
+      "title": "Snowflakes and a laser maze at the Science and Industry Museum",
+      "body": "The museum’s free winter programme starts Saturday 19 December. Families can make symmetrical snowflakes, try the laser maze and see the decorated Power Hall. It runs through Sunday 3 January, except 24–26 December and New Year’s Day. Book free museum admission separately from any ticketed extras.",
+      "when": "Sat 19 Dec–Sun 3 Jan · holiday closures apply",
+      "what": "Free winter activities",
+      "where": "Science and Industry Museum",
+      "days": [
+        "2026-12-19",
+        "2026-12-20"
+      ],
+      "src": [
+        4
+      ],
+      "links": [
+        [
+          "https://www.scienceandindustrymuseum.org.uk/whats-on/winter-2026",
+          "Science and Industry Museum: winter programme"
+        ]
+      ],
+      "mg": {
+        "kind": "count",
+        "value": "19",
+        "caption": "December opening",
+        "sub": "Free admission"
+      },
+      "mg_caption": [
+        "FAMILY / FREE MUSEUM",
+        "Free admission"
+      ],
+      "mg_alt": "19 · December opening · Free admission",
+      "chip": "Free admission"
+    },
+    {
+      "type": "event",
+      "sub": "Museum",
+      "short": "Winter Animals Trail",
+      "tag": "FAMILY / FREE TRAIL",
+      "title": "Find seven winter animals at Manchester Museum",
+      "body": "Pick up the free Winter Animals Trail in the Living Worlds gallery and find seven animals, then turn your sheet into a postcard. It’s a drop-in activity through Sunday 10 January on museum opening days. Check the museum hours before going, especially around Christmas.",
+      "when": "Museum opening days · through Sun 10 Jan",
+      "what": "Free, drop-in animal trail",
+      "where": "Manchester Museum, Oxford Road",
+      "days": "all",
+      "src": [
+        5,
+        6
+      ],
+      "links": [
+        [
+          "https://www.museum.manchester.ac.uk/event/winter-animals-trail",
+          "Manchester Museum: Winter Animals Trail"
+        ],
+        [
+          "https://www.museum.manchester.ac.uk/plan-your-visit",
+          "Manchester Museum: opening times"
+        ]
+      ],
+      "mg": {
+        "kind": "count",
+        "value": "7",
+        "caption": "Animals to find",
+        "sub": "Free drop-in"
+      },
+      "mg_caption": [
+        "FAMILY / FREE TRAIL",
+        "Free drop-in"
+      ],
+      "mg_alt": "7 · Animals to find · Free drop-in",
+      "chip": "Free drop-in"
+    },
+    {
+      "type": "event",
+      "sub": "Pantomime",
+      "short": "Dick Whittington",
+      "tag": "FAMILY / PANTOMIME",
+      "title": "Dick Whittington continues at the Opera House",
+      "body": "Jason Manford and Ben Nickless star in this year’s family pantomime at the Opera House. The show runs through Sunday 3 January. The calendar lists individual performances, including matinees on selected days; check the ticket page for times, prices and availability before travelling.",
+      "when": "Selected shows through Sun 3 Jan",
+      "what": "Family pantomime",
+      "where": "Opera House, Quay Street",
+      "days": "all",
+      "src": [
+        15
+      ],
+      "links": [
+        [
+          "https://www.atgtickets.com/shows/dick-whittington-pantomime/opera-house-manchester/",
+          "ATG: Dick Whittington performance calendar"
+        ]
+      ],
+      "mg": {
+        "kind": "count",
+        "value": "3",
+        "caption": "January final date",
+        "sub": "Ticketed"
+      },
+      "mg_caption": [
+        "FAMILY / PANTOMIME",
+        "Ticketed"
+      ],
+      "mg_alt": "3 · January final date · Ticketed",
+      "chip": "Ticketed"
+    },
+    {
+      "type": "event",
+      "sub": "Football",
+      "short": "City v Hull",
+      "tag": "SPORT / ETIHAD",
+      "title": "Manchester City host Hull on Saturday",
+      "body": "Manchester City play Hull City at the Etihad Stadium on Saturday 19 December at 15:00. Allow extra time around Etihad Campus and Alan Turing Way before kick-off and after the match, especially if using the 53 or changing at Piccadilly.",
+      "when": "Sat 19 Dec · 15:00",
+      "what": "Premier League home match",
+      "where": "Etihad Stadium",
+      "days": [
+        "2026-12-19"
+      ],
+      "src": [
+        7
+      ],
+      "links": [
+        [
+          "https://www.mancity.com/tickets/mens/man-city-v-hull-19-dec-2026",
+          "Manchester City: Hull fixture"
+        ]
+      ],
+      "mg": {
+        "kind": "count",
+        "value": "15",
+        "caption": "Kick-off hour",
+        "sub": "Saturday 15:00"
+      },
+      "mg_caption": [
+        "SPORT / ETIHAD",
+        "Saturday 15:00"
+      ],
+      "mg_alt": "15 · Kick-off hour · Saturday 15:00",
+      "chip": "Saturday 15:00"
+    },
+    {
+      "type": "news",
+      "sub": "Bus passes",
+      "short": "Our Pass 11–16",
+      "tag": "NEWS / FREE BUS TRAVEL",
+      "title": "Apply now for January’s Our Pass 11–16",
+      "body": "From Monday 4 January, eligible Greater Manchester residents in school years 7–11 can travel free on buses, including school buses. Eligible children with an igo card can use it as it is. New applicants pay a £10 admin fee. Apply early if you need a physical card. The pass doesn’t cover tram or rail fares.",
+      "when": "Apply now · journeys from Mon 4 Jan",
+      "what": "Free bus travel for eligible 11–16s",
+      "where": "Greater Manchester",
+      "days": "all",
+      "src": [
+        8,
+        9
+      ],
+      "links": [
+        [
+          "https://www.beenetwork.com/11-16",
+          "Bee Network: Our Pass 11–16 applications"
+        ],
+        [
+          "https://news.tfgm.com/press-releases/f65c7c7a-7b00-4e4e-8825-fd1439d491d0/free-bus-travel-for-young-people-in-greater-manchester-as-our-pass-11-16-applications-open-today",
+          "TfGM: Our Pass launch"
+        ]
+      ],
+      "mg": {
+        "kind": "count",
+        "value": "£10",
+        "caption": "New application fee",
+        "sub": "Eligible igo cards work"
+      },
+      "mg_caption": [
+        "NEWS / FREE BUS TRAVEL",
+        "Eligible igo cards work"
+      ],
+      "mg_alt": "£10 · New application fee · Eligible igo cards work",
+      "chip": "Eligible igo cards work"
+    },
+    {
+      "type": "news",
+      "sub": "Households",
+      "short": "£100 energy payment",
+      "tag": "NEWS / HOUSEHOLD SUPPORT",
+      "title": "Council sets out how the £100 energy payment will work",
+      "body": "Manchester City Council says eligible households living in their main or only home in council tax bands A–D on Monday 4 January will receive £100. It plans to write in January and start paying in mid-January. Council-tax Direct Debit households will be paid automatically; others should wait for the council’s letter.",
+      "when": "Eligibility date Mon 4 Jan",
+      "what": "Council will write to eligible households",
+      "where": "Manchester City Council area",
+      "days": "all",
+      "src": [
+        10
+      ],
+      "links": [
+        [
+          "https://www.manchester.gov.uk/council-tax/household-energy-payment-2027",
+          "Manchester City Council: Household Energy Payment"
+        ]
+      ],
+      "mg": {
+        "kind": "count",
+        "value": "£100",
+        "caption": "Household payment",
+        "sub": "Letters in January"
+      },
+      "mg_caption": [
+        "NEWS / HOUSEHOLD SUPPORT",
+        "Letters in January"
+      ],
+      "mg_alt": "£100 · Household payment · Letters in January",
+      "chip": "Letters in January"
+    },
+    {
+      "type": "transport",
+      "sub": "Bus",
+      "short": "Crumpsall bus diversions",
+      "tag": "BUS / CRUMPSALL",
+      "title": "Bus diversions in Crumpsall and the city centre",
+      "body": "Crescent Road works divert the 41, 52, 53, 94 and 151 in Crumpsall. The citybound 118 diverts off Rochdale Road on the weekend through Sunday 20 December. In town, the 41 also diverts during the weekend one-way closure on Corporation Street between Miller Street and Todd Street.",
+      "when": "Crescent Road ongoing · 118 alerts to Sun 20 Dec",
+      "what": "Crescent Road · citybound 118 · city-centre 41",
+      "where": "Crumpsall · Rochdale Road · city centre",
+      "days": "all",
+      "src": [
+        11,
+        16
+      ],
+      "links": [
+        [
+          "https://tfgm.com/travel-updates/live-departures/bus/1800NB43451?no-script=true&serviceName=118&serviceName=156&serviceName=53",
+          "Bee Network: hospital bus alerts"
+        ],
+        [
+          "https://tfgm.com/travel-updates/live-departures/bus/1800NB42831?no-script=true",
+          "Bee Network: Delaunays Road alerts"
+        ]
+      ],
+      "mg": {
+        "kind": "count",
+        "value": "118",
+        "caption": "Citybound bus",
+        "sub": "Check live stops"
+      },
+      "mg_caption": [
+        "BUS / CRUMPSALL",
+        "Check live stops"
+      ],
+      "mg_alt": "118 · Citybound bus · Check live stops",
+      "meter": 2
+    },
+    {
+      "type": "transport",
+      "sub": "Rail",
+      "short": "Deansgate and tap-and-go",
+      "tag": "RAIL / CITY CENTRE",
+      "title": "Deansgate closes early; rail tap-and-go starts on one route",
+      "body": "Deansgate station closes at 20:00 on Friday 18 December and 18:00 on Saturday 19 December. Separately, adult full-fare contactless tap-and-go is now available at 14 stations between Piccadilly, Glossop and Hadfield. It doesn’t cover Manchester Victoria or discounted child and Railcard fares.",
+      "when": "Fri 18–Sat 19 Dec · early closures",
+      "what": "Rail tap-and-go on one corridor",
+      "where": "Deansgate · Piccadilly–Glossop/Hadfield",
+      "days": [
+        "2026-12-18",
+        "2026-12-19"
+      ],
+      "src": [
+        12,
+        13,
+        14
+      ],
+      "links": [
+        [
+          "https://tfgm.com/christmas/travel-information",
+          "Bee Network: festive travel"
+        ],
+        [
+          "https://www.nationalrail.co.uk/gmtapandgo/",
+          "National Rail: participating tap-and-go stations"
+        ]
+      ],
+      "mg": {
+        "kind": "count",
+        "value": "14",
+        "caption": "Tap-and-go stations",
+        "sub": "Full-fare adults"
+      },
+      "mg_caption": [
+        "RAIL / CITY CENTRE",
+        "Full-fare adults"
+      ],
+      "mg_alt": "14 · Tap-and-go stations · Full-fare adults",
+      "meter": 2
+    }
+  ],
+  "sources": [
+    [
+      "https://www.manchester.gov.uk/christmas-in-manchester-2026/christmas-markets",
+      "Manchester City Council: market sites and hours"
+    ],
+    [
+      "https://www.zipworld.co.uk/events/manchesters-christmas-grotto",
+      "Zip World: Heaton Park grotto"
+    ],
+    [
+      "https://northernlightsmanchester.com/",
+      "Northern Lights: event and bookings"
+    ],
+    [
+      "https://www.scienceandindustrymuseum.org.uk/whats-on/winter-2026",
+      "Science and Industry Museum: winter programme"
+    ],
+    [
+      "https://www.museum.manchester.ac.uk/event/winter-animals-trail",
+      "Manchester Museum: Winter Animals Trail"
+    ],
+    [
+      "https://www.museum.manchester.ac.uk/plan-your-visit",
+      "Manchester Museum: opening times"
+    ],
+    [
+      "https://www.mancity.com/tickets/mens/man-city-v-hull-19-dec-2026",
+      "Manchester City: Hull fixture"
+    ],
+    [
+      "https://www.beenetwork.com/11-16",
+      "Bee Network: Our Pass 11–16 applications"
+    ],
+    [
+      "https://news.tfgm.com/press-releases/f65c7c7a-7b00-4e4e-8825-fd1439d491d0/free-bus-travel-for-young-people-in-greater-manchester-as-our-pass-11-16-applications-open-today",
+      "TfGM: Our Pass launch"
+    ],
+    [
+      "https://www.manchester.gov.uk/council-tax/household-energy-payment-2027",
+      "Manchester City Council: Household Energy Payment"
+    ],
+    [
+      "https://tfgm.com/travel-updates/live-departures/bus/1800NB43451?no-script=true&serviceName=118&serviceName=156&serviceName=53",
+      "Bee Network: hospital bus alerts"
+    ],
+    [
+      "https://tfgm.com/christmas/travel-information",
+      "Bee Network: festive travel"
+    ],
+    [
+      "https://www.nationalrail.co.uk/gmtapandgo/",
+      "National Rail: participating tap-and-go stations"
+    ],
+    [
+      "https://tfgm.com/tickets-and-passes/train-tickets",
+      "Bee Network: rail contactless rules"
+    ],
+    [
+      "https://www.atgtickets.com/shows/dick-whittington-pantomime/opera-house-manchester/",
+      "ATG: Dick Whittington performance calendar"
+    ],
+    [
+      "https://tfgm.com/travel-updates/live-departures/bus/1800NB42831?no-script=true",
+      "Bee Network: Delaunays Road alerts"
+    ]
+  ]
+}
