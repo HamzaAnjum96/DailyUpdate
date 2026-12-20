@@ -1,0 +1,514 @@
+{
+  "week": 52,
+  "rev": "A",
+  "start": "2026-12-20",
+  "end": "2026-12-27",
+  "checked": "2026-12-20",
+  "tz": "GMT",
+  "note": "Checked 20 December 2026. All times are GMT. Check holiday timetables and ticket availability before travelling.",
+  "cards": [
+    {
+      "type": "sale",
+      "sub": "Markets",
+      "short": "Christmas markets",
+      "tag": "MARKET / CITY CENTRE",
+      "title": "Eight Christmas markets finish Tuesday at 18:00",
+      "body": "Visit most city-centre stalls by 18:00 on Tuesday 22 December. Albert Square and Cathedral Gardens are the exceptions: they close at 17:00 on Christmas Eve, shut on Christmas Day and reopen from 10:00 to 18:00 on Boxing Day. Both continue to Sunday 3 January. The ice rink has its own timetable.",
+      "when": "Tue 22 Dec · most stalls close at 18:00",
+      "what": "Two sites reopen Boxing Day",
+      "where": "Manchester city centre",
+      "days": [
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "src": [
+        1
+      ],
+      "links": [
+        [
+          "https://www.manchester.gov.uk/news-stories/2026/swing-grills-artisan-pastries-gluhwein-gifts-a-pop-up-pub-giant-ferris-wheel-live-entertainment-ice-rink-and-bratwurst-manchesters-christmas-markets-open-in-four-weeks-time",
+          "Council: market closing times"
+        ]
+      ],
+      "mg": {
+        "kind": "count",
+        "value": "8",
+        "caption": "Market sites finish Tuesday",
+        "sub": "Most stalls shut at 18:00"
+      },
+      "mg_caption": [
+        "MARKET / CITY CENTRE",
+        "Most stalls shut at 18:00"
+      ],
+      "mg_alt": "8 · Market sites finish Tuesday · Most stalls shut at 18:00",
+      "chip": "Most stalls shut at 18:00",
+      "priority": true,
+      "headline": "LAST CALL FOR MOST MARKETS"
+    },
+    {
+      "type": "event",
+      "sub": "Heaton Park",
+      "short": "Free Heaton Park days",
+      "tag": "FAMILY / HEATON PARK",
+      "title": "Elf hunt, buggy-friendly walk and storytime",
+      "body": "Pick up Monday’s elf hunt sheet at the Hayloft in Stables Café from 10:00 to 12:30. Tuesday’s pushchair-friendly walk leaves park reception at 14:00 and lasts an hour. Wednesday’s stories begin at 11:00, 11:30 and 12:00 in the classroom beside Stables Café. The council lists all three as drop-ins.",
+      "when": "Mon 21–Wed 23 Dec",
+      "what": "Three free activities",
+      "where": "Heaton Park",
+      "days": [
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23"
+      ],
+      "src": [
+        2,
+        3
+      ],
+      "links": [
+        [
+          "https://www.manchester.gov.uk/parks-leisure-and-the-arts/parks-playgrounds-allotments-and-open-spaces/heaton-park/what-to-see-and-do/events-at-heaton-park",
+          "Council: Heaton Park programme"
+        ],
+        [
+          "https://loadstodo.co.uk/guides/schoolhols/",
+          "Manchester: free holiday activities"
+        ]
+      ],
+      "mg": {
+        "kind": "count",
+        "value": "3",
+        "caption": "Free family activities",
+        "sub": "Council lists as drop-in"
+      },
+      "mg_caption": [
+        "FAMILY / HEATON PARK",
+        "Council lists as drop-in"
+      ],
+      "mg_alt": "3 · Free family activities · Council lists as drop-in",
+      "chip": "Council lists as drop-in"
+    },
+    {
+      "type": "event",
+      "sub": "Heaton Park",
+      "short": "Grotto and light trail",
+      "tag": "FAMILY / HEATON PARK",
+      "title": "Last chance for the daytime grotto",
+      "body": "Zip World’s ticketed daytime grotto finishes on Thursday 24 December. Children can decorate a bauble and meet Santa. Northern Lights is a separate evening event, with a roughly one-mile illuminated trail and timed admission on selected dates through Thursday 31 December. Check the correct calendar before travelling.",
+      "when": "Grotto through Thu 24 Dec · light trail through 31 Dec",
+      "what": "Two separate ticketed events",
+      "where": "Heaton Park",
+      "days": [
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
+      ],
+      "src": [
+        4,
+        5
+      ],
+      "links": [
+        [
+          "https://www.zipworld.co.uk/events/manchesters-christmas-grotto",
+          "Zip World: grotto tickets"
+        ],
+        [
+          "https://northernlightsmanchester.com/",
+          "Northern Lights: dated tickets"
+        ]
+      ],
+      "mg": {
+        "kind": "count",
+        "value": "24",
+        "caption": "December grotto finishes",
+        "sub": "Check timed tickets"
+      },
+      "mg_caption": [
+        "FAMILY / HEATON PARK",
+        "Check timed tickets"
+      ],
+      "mg_alt": "24 · December grotto finishes · Check timed tickets",
+      "chip": "Check timed tickets"
+    },
+    {
+      "type": "event",
+      "sub": "Soft play",
+      "short": "Harpurhey soft play",
+      "tag": "FAMILY / HARPURHEY",
+      "title": "Four Sunday soft-play sessions at North City",
+      "body": "Better advertises £1 soft play during its holiday offer with a free MCRactive Junior Resident pay-as-you-go membership. The Sunday 27 December timetable lists one-hour sessions starting at 10:00, 11:00, 12:00 and 13:00 for children up to 10. One adult is included with each junior ticket. Check availability and bring socks.",
+      "when": "Sun 27 Dec · 10:00, 11:00, 12:00, 13:00",
+      "what": "£1 with eligible junior membership",
+      "where": "North City Family & Fitness Centre",
+      "days": [
+        "2026-12-27"
+      ],
+      "src": [
+        6,
+        7
+      ],
+      "links": [
+        [
+          "https://www.better.org.uk/leisure-centre/manchester/activities/kids",
+          "Better: £1 soft play and membership"
+        ],
+        [
+          "https://resources.better.org.uk/leisure-centre/manchester/north-city/timetable?timetables_items_date=2026-12-27",
+          "Better: Sunday timetable"
+        ]
+      ],
+      "mg": {
+        "kind": "count",
+        "value": "£1",
+        "caption": "Eligible junior tickets",
+        "sub": "Book a timed session"
+      },
+      "mg_caption": [
+        "FAMILY / HARPURHEY",
+        "Book a timed session"
+      ],
+      "mg_alt": "£1 · Eligible junior tickets · Book a timed session",
+      "chip": "Book a timed session"
+    },
+    {
+      "type": "event",
+      "sub": "Library",
+      "short": "Crumpsall library",
+      "tag": "FAMILY / CRUMPSALL",
+      "title": "Abraham Moss Library is open for self-service on Sunday",
+      "body": "For a free indoor stop on Sunday 27 December, Abraham Moss Library lists self-service from 09:00 to 17:00. Central and North City libraries are closed that day. These are the library’s holiday hours, not the leisure centre’s. Use Manchester Libraries’ dated timetable rather than the branch’s usual opening hours.",
+      "when": "Sun 27 Dec · 09:00–17:00",
+      "what": "Free library self-service",
+      "where": "Abraham Moss Library, Crumpsall",
+      "days": [
+        "2026-12-27"
+      ],
+      "src": [
+        8
+      ],
+      "links": [
+        [
+          "https://manclibraries.blog/christmas-opening-hours-2026/",
+          "Manchester Libraries: holiday timetable"
+        ]
+      ],
+      "mg": {
+        "kind": "count",
+        "value": "9",
+        "caption": "Sunday opening hour",
+        "sub": "Self-service only"
+      },
+      "mg_caption": [
+        "FAMILY / CRUMPSALL",
+        "Self-service only"
+      ],
+      "mg_alt": "9 · Sunday opening hour · Self-service only",
+      "chip": "Self-service only"
+    },
+    {
+      "type": "event",
+      "sub": "Museum",
+      "short": "Winter science",
+      "tag": "FAMILY / FREE MUSEUM",
+      "title": "Free winter activities return on Sunday",
+      "body": "The Science and Industry Museum reopens on Sunday 27 December after closing from Christmas Eve through Boxing Day. Its winter programme includes making symmetrical snowflakes, a laser maze and a decorated Power Hall. It also runs earlier in the week through Wednesday 23 December. Book free admission before you go.",
+      "when": "Through Wed 23 Dec, then from Sun 27 Dec",
+      "what": "Free winter programme",
+      "where": "Science and Industry Museum",
+      "days": [
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-27"
+      ],
+      "src": [
+        9
+      ],
+      "links": [
+        [
+          "https://www.scienceandindustrymuseum.org.uk/whats-on/winter-2026",
+          "Museum: winter programme and admission"
+        ]
+      ],
+      "mg": {
+        "kind": "count",
+        "value": "27",
+        "caption": "December reopening",
+        "sub": "Book free admission"
+      },
+      "mg_caption": [
+        "FAMILY / FREE MUSEUM",
+        "Book free admission"
+      ],
+      "mg_alt": "27 · December reopening · Book free admission",
+      "chip": "Book free admission"
+    },
+    {
+      "type": "event",
+      "sub": "Hockey",
+      "short": "Boxing Day hockey",
+      "tag": "SPORT / AO ARENA",
+      "title": "Manchester Storm play Guildford on Boxing Day",
+      "body": "Doors open at 17:30 for a 19:00 start at the AO Arena on Saturday 26 December. There are no National Rail trains from Manchester that day. Check your return tram or bus before heading out. Bee Network warns that roads around the arena may close temporarily after events, including stretches of Trinity Way and Cheetham Hill Road.",
+      "when": "Sat 26 Dec · 19:00 · doors 17:30",
+      "what": "Manchester Storm vs Guildford Flames",
+      "where": "AO Arena",
+      "days": [
+        "2026-12-26"
+      ],
+      "src": [
+        10,
+        11,
+        16
+      ],
+      "links": [
+        [
+          "https://www.ao-arena.com/events/detail/storm-vs-flames-december",
+          "AO Arena: match and tickets"
+        ],
+        [
+          "https://tfgm.com/getting-to-the-ao-arena",
+          "Bee Network: arena travel"
+        ],
+        [
+          "https://www.nationalrail.co.uk/travel-information/christmas/",
+          "National Rail: Christmas and Boxing Day"
+        ]
+      ],
+      "mg": {
+        "kind": "count",
+        "value": "19",
+        "caption": "Boxing Day face-off hour",
+        "sub": "Plan the journey home"
+      },
+      "mg_caption": [
+        "SPORT / AO ARENA",
+        "Plan the journey home"
+      ],
+      "mg_alt": "19 · Boxing Day face-off hour · Plan the journey home",
+      "chip": "Plan the journey home"
+    },
+    {
+      "type": "news",
+      "sub": "Collections",
+      "short": "Christmas bins",
+      "tag": "NEWS / BIN COLLECTIONS",
+      "title": "Friday’s Manchester bins move to Sunday",
+      "body": "If Manchester City Council normally empties your bins on Friday, put them out on Sunday 27 December instead of Christmas Day. The following Friday’s collection moves from New Year’s Day to Saturday 2 January. Other collection days are unchanged. Check your own bin calendar if you’re not sure which bin is due.",
+      "when": "Fri 25 Dec → Sun 27 Dec",
+      "what": "Friday rounds only",
+      "where": "Manchester City Council area",
+      "days": [
+        "2026-12-25",
+        "2026-12-27"
+      ],
+      "src": [
+        12
+      ],
+      "links": [
+        [
+          "https://www.manchester.gov.uk/bins-rubbish-and-recycling/recycling-christmas-trees-wrapping-and-more",
+          "Council: Christmas bin collections"
+        ]
+      ],
+      "mg": {
+        "kind": "count",
+        "value": "27",
+        "caption": "December replacement collection",
+        "sub": "Friday rounds only"
+      },
+      "mg_caption": [
+        "NEWS / BIN COLLECTIONS",
+        "Friday rounds only"
+      ],
+      "mg_alt": "27 · December replacement collection · Friday rounds only",
+      "chip": "Friday rounds only"
+    },
+    {
+      "type": "transport",
+      "sub": "Bus",
+      "short": "Christmas buses",
+      "tag": "TRAVEL / BUS",
+      "title": "Check the last bus before Christmas Eve travel",
+      "body": "Bee Network buses start finishing around 21:00 on Christmas Eve. On Christmas Day only route 43 runs, to a special airport timetable. Boxing Day has selected routes only: check your exact stop and return trip. Crescent Road works in Crumpsall still affect routes 41, 52, 53, 94 and 151 when they’re running.",
+      "when": "Thu 24–Sat 26 Dec · Crescent Road ongoing",
+      "what": "Early finishes and reduced services",
+      "where": "Greater Manchester",
+      "days": [
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26"
+      ],
+      "src": [
+        13,
+        14,
+        15
+      ],
+      "links": [
+        [
+          "https://news.tfgm.com/press-releases/84f186d7-9182-412d-ab65-451f8dcfcc35/bee-network-sets-out-christmas-and-new-year-services-to-keep-greater-manchester-moving",
+          "Bee Network: festive service notice"
+        ],
+        [
+          "https://tfgm.com/christmas-operating-times",
+          "Bee Network: route-by-route holiday times"
+        ],
+        [
+          "https://tfgm.com/travel-updates/live-departures/bus/1800NB40881?no-script=true&serviceName=151&serviceName=41&serviceName=52&serviceName=53&serviceName=94",
+          "Bee Network: Crescent Road stop alerts"
+        ]
+      ],
+      "mg": {
+        "kind": "count",
+        "value": "43",
+        "caption": "Only Christmas Day Bee bus",
+        "sub": "Check your exact stop"
+      },
+      "mg_caption": [
+        "TRAVEL / BUS",
+        "Check your exact stop"
+      ],
+      "mg_alt": "43 · Only Christmas Day Bee bus · Check your exact stop",
+      "meter": 4
+    },
+    {
+      "type": "transport",
+      "sub": "Tram and rail",
+      "short": "Christmas trams and trains",
+      "tag": "TRAVEL / TRAM AND RAIL",
+      "title": "No trams on Christmas Day, no trains on Boxing Day",
+      "body": "Last city-centre trams leave after 20:00 on Christmas Eve, varying by route. Metrolink is closed on Christmas Day and runs a holiday service on Boxing Day; check the Bury line stops before leaving. Manchester has no National Rail trains on either day. On Sunday 27 December, Stockport and Airport rail journeys are disrupted before 10:00.",
+      "when": "Thu 24–Sun 27 Dec",
+      "what": "Holiday services and Sunday engineering",
+      "where": "Manchester tram and rail network",
+      "days": [
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "src": [
+        13,
+        14,
+        16,
+        17,
+        18
+      ],
+      "links": [
+        [
+          "https://news.tfgm.com/press-releases/84f186d7-9182-412d-ab65-451f8dcfcc35/bee-network-sets-out-christmas-and-new-year-services-to-keep-greater-manchester-moving",
+          "Bee Network: festive service notice"
+        ],
+        [
+          "https://tfgm.com/christmas-operating-times",
+          "Bee Network: route-by-route holiday times"
+        ],
+        [
+          "https://www.nationalrail.co.uk/travel-information/christmas/",
+          "National Rail: Christmas and Boxing Day"
+        ],
+        [
+          "https://www.nationalrail.co.uk/engineering-works/manchester-piccadilly-and-stockport-20261227/",
+          "National Rail: Sunday Stockport works"
+        ],
+        [
+          "https://www.northernrailway.co.uk/travel/christmas-new-year",
+          "Northern: Sunday airport rail changes"
+        ]
+      ],
+      "mg": {
+        "kind": "count",
+        "value": "10",
+        "caption": "Sunday rail work ends at 10:00",
+        "sub": "Check Stockport and Airport"
+      },
+      "mg_caption": [
+        "TRAVEL / TRAM AND RAIL",
+        "Check Stockport and Airport"
+      ],
+      "mg_alt": "10 · Sunday rail work ends at 10:00 · Check Stockport and Airport",
+      "meter": 4
+    }
+  ],
+  "sources": [
+    [
+      "https://www.manchester.gov.uk/news-stories/2026/swing-grills-artisan-pastries-gluhwein-gifts-a-pop-up-pub-giant-ferris-wheel-live-entertainment-ice-rink-and-bratwurst-manchesters-christmas-markets-open-in-four-weeks-time",
+      "Council: market closing times"
+    ],
+    [
+      "https://www.manchester.gov.uk/parks-leisure-and-the-arts/parks-playgrounds-allotments-and-open-spaces/heaton-park/what-to-see-and-do/events-at-heaton-park",
+      "Council: Heaton Park programme"
+    ],
+    [
+      "https://loadstodo.co.uk/guides/schoolhols/",
+      "Manchester: free holiday activities"
+    ],
+    [
+      "https://www.zipworld.co.uk/events/manchesters-christmas-grotto",
+      "Zip World: grotto tickets"
+    ],
+    [
+      "https://northernlightsmanchester.com/",
+      "Northern Lights: dated tickets"
+    ],
+    [
+      "https://www.better.org.uk/leisure-centre/manchester/activities/kids",
+      "Better: £1 soft play and membership"
+    ],
+    [
+      "https://resources.better.org.uk/leisure-centre/manchester/north-city/timetable?timetables_items_date=2026-12-27",
+      "Better: Sunday timetable"
+    ],
+    [
+      "https://manclibraries.blog/christmas-opening-hours-2026/",
+      "Manchester Libraries: holiday timetable"
+    ],
+    [
+      "https://www.scienceandindustrymuseum.org.uk/whats-on/winter-2026",
+      "Museum: winter programme and admission"
+    ],
+    [
+      "https://www.ao-arena.com/events/detail/storm-vs-flames-december",
+      "AO Arena: match and tickets"
+    ],
+    [
+      "https://tfgm.com/getting-to-the-ao-arena",
+      "Bee Network: arena travel"
+    ],
+    [
+      "https://www.manchester.gov.uk/bins-rubbish-and-recycling/recycling-christmas-trees-wrapping-and-more",
+      "Council: Christmas bin collections"
+    ],
+    [
+      "https://news.tfgm.com/press-releases/84f186d7-9182-412d-ab65-451f8dcfcc35/bee-network-sets-out-christmas-and-new-year-services-to-keep-greater-manchester-moving",
+      "Bee Network: festive service notice"
+    ],
+    [
+      "https://tfgm.com/christmas-operating-times",
+      "Bee Network: route-by-route holiday times"
+    ],
+    [
+      "https://tfgm.com/travel-updates/live-departures/bus/1800NB40881?no-script=true&serviceName=151&serviceName=41&serviceName=52&serviceName=53&serviceName=94",
+      "Bee Network: Crescent Road stop alerts"
+    ],
+    [
+      "https://www.nationalrail.co.uk/travel-information/christmas/",
+      "National Rail: Christmas and Boxing Day"
+    ],
+    [
+      "https://www.nationalrail.co.uk/engineering-works/manchester-piccadilly-and-stockport-20261227/",
+      "National Rail: Sunday Stockport works"
+    ],
+    [
+      "https://www.northernrailway.co.uk/travel/christmas-new-year",
+      "Northern: Sunday airport rail changes"
+    ]
+  ]
+}
